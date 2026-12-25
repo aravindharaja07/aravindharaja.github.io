@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aravindha Raja portfolio</title>
+<meta name="claude:search" content="Personal portfolio website for a finance and accounting candidate in Galway, Ireland. A one-page online CV with an introduction, experience, qualifications, training and contact links, under an illustration of a colourful harbour terrace.">
+<meta name="description" content="Aravindha Raja: MSc Corporate Finance, ACCA candidate, based in Galway and open to accounting, audit and financial reporting roles.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b2a33);--ink:light-dark(#10303a,#eef7f8);--soft:light-dark(#46626b,#b3cdd3);--line:light-dark(#cfdfe2,#27505c);--sky:light-dark(#a9dcea,#123f50);--sun:light-dark(#ffd23f,#e8b92c);--sunink:#10303a;--sea:#0d5265;--coral:light-dark(#c93a2b,#ff8a78)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1160px;margin:auto;padding-inline:max(5vw,16px)}
+section{padding-block:clamp(44px,6vw,80px)}
+h1,h2,h3,p,ul{margin:0}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.1;font-weight:800;margin-bottom:28px}
+h3{font-size:20px;line-height:1.3}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--sky)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-block:12px}
+nav a{padding-block:10px;font-weight:500;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{padding-block:clamp(20px,4vw,48px) 28px}
+h1{font-size:clamp(38px,6.4vw,52px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+.hero p{font-size:clamp(18px,2.4vw,21px);max-width:36em;margin-top:14px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.go a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.go a:first-child{background:var(--ink);color:var(--bg)}
+#quay{display:block;width:100%;height:clamp(230px,34vw,400px)}
+</style>
+<header>
+<div class="in">
+<nav aria-label="Sections"><a href="#about">About</a><a href="#experience">Experience</a><a href="#qualifications">Qualifications</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<h1>Aravindha Raja</h1>
+<p>Part-qualified accountant in Galway, with an MSc in Corporate Finance and a background in accounting and audit.</p>
+<div class="go"><a href="#contact">Get in touch</a><a href="https://www.linkedin.com/in/s-aravindha-raja/">LinkedIn</a></div>
+</div>
+</div>
+<svg id="quay" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of a row of colourful terraced houses along a harbour"></svg>
+</header>
+
+<style>
+#about .in{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px 64px}
+#about p+p{margin-top:16px}
+#about h2{margin-bottom:20px}
+#about ul{list-style:none;padding:0}
+#about li{padding:14px 0;border-top:1px solid var(--line)}
+#about li:last-child{border-bottom:1px solid var(--line)}
+#about b{display:block}
+#about span{color:var(--soft)}
+@media(max-width:680px){#about .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="in">
+<div><h2>About me</h2>
+<p>I'm looking for a full-time role in accounting, audit or financial reporting. I completed my master's at the University of Galway and am working through the ACCA qualification.</p>
+<p>Alongside my studies I work part-time in events at The Galmont Hotel, where I'm an assistant team lead.</p></div>
+<ul>
+<li><b>Roles</b><span>Accounting, audit, financial reporting</span></li>
+<li><b>Location</b><span>Galway, open to relocating anywhere in Ireland</span></li>
+<li><b>Availability</b><span>Immediate</span></li>
+<li><b>Languages</b><span>English, Tamil</span></li>
+</ul>
+</div></section>
+
+<style>
+#experience{background:var(--sun);color:var(--sunink)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:6px 40px;padding-block:22px;border-top:2px solid var(--sunink)}
+.job p{max-width:60ch}
+@media(max-width:600px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience"><div class="in">
+<h2>Experience</h2>
+<div class="job"><p>Sep 2024 to present</p><div><h3>Events Assistant Team Lead</h3><p>The Galmont Hotel, Galway. Part-time.</p></div></div>
+<!-- Add accounting and audit roles here: copy the block above for each one -->
+</div></section>
+
+<style>
+.q{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 64px}
+.q p{color:var(--soft);margin-top:4px}
+.q strong{display:block;font-size:clamp(28px,4vw,40px);line-height:1.1;font-weight:800;color:var(--coral);margin-bottom:8px}
+@media(max-width:600px){.q{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="qualifications"><div class="in">
+<h2>Qualifications and training</h2>
+<div class="q">
+<div><strong>MSc</strong><h3>Corporate Finance</h3><p>University of Galway</p></div>
+<div><strong>5 papers</strong><h3>ACCA candidate</h3><p>Completed as of December 2026</p></div>
+<div><h3>VAT in the EU: Basics</h3><p>Udemy</p></div>
+<div><h3>Online Bookkeeping, VAT and Payroll Training</h3><p>Udemy</p></div>
+</div></div></section>
+
+<style>
+#contact{background:var(--sea);color:#fff}
+#contact h2{margin-bottom:12px}
+#contact p+p{margin-top:14px}
+#contact .big{font-size:clamp(18px,3.4vw,28px);font-weight:700;overflow-wrap:anywhere}
+</style>
+<section id="contact"><div class="in">
+<h2>Contact</h2>
+<p>If you're hiring for a finance role, I'd be glad to hear from you.</p>
+<p class="big"><a href="mailto:aravindharaja07@gmail.com">aravindharaja07@gmail.com</a></p>
+<p class="big"><a href="https://www.linkedin.com/in/s-aravindha-raja/">LinkedIn profile</a></p>
+</div></section>
+
+<script>
+{
+const H=[[-20,150,'#e4572e'],[110,185,'#fff4d6'],[225,140,'#2f7fb5'],[345,205,'#f2a7b5'],[460,165,'#ffd23f'],[590,215,'#ffffff'],[700,150,'#3c9d8f'],[830,190,'#e4572e'],[945,160,'#f6e3b4'],[1070,200,'#2f7fb5']];
+const base=300;
+let s='<path d="M0 230Q220 150 470 205T900 175T1200 215V310H0Z" fill="#5fa3b0"/><path d="M0 262Q300 205 620 250T1200 240V310H0Z" fill="#3f8796"/>';
+H.forEach(([x,h,c],i)=>{
+ const w=(H[i+1]?H[i+1][0]:1220)-x,y=base-h;
+ s+=`<rect x="${x+w*.68}" y="${y-52}" width="20" height="46" fill="#8a4a3c"/><rect x="${x+w*.68-3}" y="${y-56}" width="26" height="7" fill="#5e3128"/>`;
+ s+=`<path d="M${x} ${y}L${x+12} ${y-34}H${x+w-12}L${x+w} ${y}Z" fill="#33505c"/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/><rect x="${x+w-12}" y="${y}" width="12" height="${h}" fill="#0b2a33" opacity=".16"/><rect x="${x}" y="${y}" width="${w}" height="6" fill="#0b2a33" opacity=".2"/>`;
+ const rows=h>180?2:1,ww=24;
+ for(let r=0;r<rows;r++)for(const f of[.18,.6]){const wx=x+w*f,wy=y+22+r*56;s+=`<rect x="${wx-3}" y="${wy-3}" width="${ww+6}" height="42" fill="#fff"/><rect x="${wx}" y="${wy}" width="${ww}" height="36" fill="${(i+r)%3?'#1d4552':'#ffe08a'}"/><path d="M${wx+ww/2} ${wy}v36M${wx} ${wy+18}h${ww}" stroke="#fff" stroke-width="2.5"/>`}
+ const d=['#10303a','#c93a2b','#ffd23f','#0d5265'][i%4];
+ s+=`<rect x="${x+w*.18-3}" y="${base-59}" width="34" height="59" fill="#fff"/><rect x="${x+w*.18}" y="${base-56}" width="28" height="56" fill="${d}"/><rect x="${x+w*.55}" y="${base-52}" width="34" height="32" fill="#fff"/><rect x="${x+w*.55+3}" y="${base-49}" width="28" height="26" fill="#1d4552"/>`;
+});
+s+=`<rect y="${base}" width="1200" height="20" fill="#8c989b"/><rect y="${base}" width="1200" height="5" fill="#c3cccd"/><rect y="320" width="1200" height="80" fill="#0d5265"/>`;
+H.forEach(([x,h,c],i)=>{const w=(H[i+1]?H[i+1][0]:1220)-x;for(let k=0;k<4;k++)s+=`<rect x="${x+8+k*7}" y="${326+k*15}" width="${w-16-k*16}" height="6" rx="3" fill="${c}" opacity="${.5-k*.1}"/>`});
+s+='<path d="M520 352h150l-20 26H542Z" fill="#c93a2b"/><path d="M520 352h150l-4 6H525Z" fill="#fff"/><path d="M592 352V262" stroke="#10303a" stroke-width="5"/><path d="M597 266L655 342H597Z" fill="#fff"/><path d="M587 280L545 342H587Z" fill="#ffd23f"/>';
+document.getElementById('quay').innerHTML=s;
+}
+</script>
+</body>
+</html>
